@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agi-Aktau | Coffee House</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f3ed;
+    color: #34251e;
+}
+
+header {
+    background: #3b261e;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin-top: 7px;
+    color: #d9c2a5;
+}
+
+nav {
+    background: #51372a;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-size: 15px;
+}
+
+.hero {
+    min-height: 350px;
+    background: linear-gradient(
+        rgba(30,20,15,.55),
+        rgba(30,20,15,.55)
+    ), url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1400');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: #c49a6c;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+section {
+    padding: 55px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.item {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 15px #0000000d;
+    transition: .3s;
+}
+
+.item:hover {
+    transform: translateY(-5px);
+}
+
+.item .emoji {
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.item h3 {
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #a36e3d;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.about {
+    background: #e9dfd2;
+    border-radius: 15px;
+    padding: 35px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+form {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 15px;
+    border: 1px solid #d3c3b4;
+    border-radius: 8px;
+    font-size: 16px;
+    background: white;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+#message {
+    text-align: center;
+    color: green;
+    margin-top: 15px;
+}
+
+footer {
+    background: #3b261e;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    line-height: 2;
+}
+
+footer a {
+    color: #e2bd91;
+}
+
+@media(max-width:600px) {
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>AGI-AKTAU</h1>
+    <p>COFFEE HOUSE • АКТАУ</p>
+</header>
+
+<nav>
+    <a href="#home">Главная</a>
+    <a href="#menu">Меню</a>
+    <a href="#about">О нас</a>
+    <a href="#contact">Контакты</a>
+</nav>
+
+<div class="hero" id="home">
+    <h2>Добро пожаловать в Agi-Aktau</h2>
+    <p>Твоя идеальная чашка кофе начинается здесь ☕</p>
+    <a href="#menu" class="btn">Посмотреть меню</a>
+</div>
+
+<section id="menu">
+    <h2 class="section-title">☕ Наше меню</h2>
+
+    <div class="menu">
+
+        <div class="item">
+            <div class="emoji">☕</div>
+            <h3>Эспрессо</h3>
+            <p>Крепкий классический кофе</p>
+            <div class="price">900 ₸</div>
+        </div>
+
+        <div class="item">
+            <div class="emoji">🥛</div>
+            <h3>Капучино</h3>
+            <p>Кофе с нежной молочной пенкой</p>
+            <div class="price">1300 ₸</div>
+        </div>
+
+        <div class="item">
+            <div class="emoji">☕</div>
+            <h3>Американо</h3>
+            <p>Классический чёрный кофе</p>
+            <div class="price">1100 ₸</div>
+        </div>
+
+        <div class="item">
+            <div class="emoji">🤎</div>
+            <h3>Латте</h3>
+            <p>Нежный кофе с молоком</p>
+            <div class="price">1400 ₸</div>
+        </div>
+
+        <div class="item">
+            <div class="emoji">🍫</div>
+            <h3>Мокка</h3>
+            <p>Кофе с шоколадом</p>
+            <div class="price">1600 ₸</div>
+        </div>
+
+        <div class="item">
+            <div class="emoji">🧊</div>
+            <h3>Айс-латте</h3>
+            <p>Освежающий холодный кофе</p>
+            <div class="price">1600 ₸</div>
+        </div>
+
+        <div class="item">
+            <div class="emoji">🍵</div>
+            <h3>Матча</h3>
+            <p>Японский зелёный чай</p>
+            <div class="price">1700 ₸</div>
+        </div>
+
+        <div class="item">
+            <div class="emoji">🍋</div>
+            <h3>Чай с лимоном</h3>
+            <p>Ароматный чёрный чай</p>
+            <div class="price">800 ₸</div>
+        </div>
+
+        <div class="item">
+            <div class="emoji">🌿</div>
+            <h3>Зелёный чай</h3>
+            <p>Лёгкий и освежающий</p>
+            <div class="price">900 ₸</div>
+        </div>
+
+        <div class="item">
+            <div class="emoji">🫖</div>
+            <h3>Чёрный чай</h3>
+            <p>Классический чай</p>
+            <div class="price">800 ₸</div>
+        </div>
+
+        <div class="item">
+            <div class="emoji">🍓</div>
+            <h3>Клубничный чай</h3>
+            <p>Фруктовый ароматный чай</p>
+            <div class="price">1400 ₸</div>
+        </div>
+
+        <div class="item">
+            <div class="emoji">🍯</div>
+            <h3>Раф</h3>
+            <p>Сливочный нежный кофе</p>
+            <div class="price">1700 ₸</div>
+        </div>
+
+        <div class="item">
+            <div class="emoji">🥤</div>
+            <h3>Фраппе</h3>
+            <p>Холодный кофейный напиток</p>
+            <div class="price">1800 ₸</div>
+        </div>
+
+        <div class="item">
+            <div class="emoji">🍊</div>
+            <h3>Апельсиновый чай</h3>
+            <p>Чай с цитрусовым вкусом</p>
+            <div class="price">1400 ₸</div>
+        </div>
+
+        <div class="item">
+            <div class="emoji">🍮</div>
+            <h3>Карамельный латте</h3>
+            <p>Латте с карамельным сиропом</p>
+            <div class="price">1600 ₸</div>
+        </div>
+
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">О нашей кофейне</h2>
+    <div class="about">
+        <h3>AGI-AKTAU COFFEE HOUSE</h3>
+        <p>
+            Мы создаём уютное место, где можно насладиться
+            вкусным кофе, ароматным чаем и приятной атмосферой.
+            Приходите к нам за хорошим настроением!
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Обратная связь</h2>
+
+    <form id="feedback">
+        <input type="text" id="name"
+        placeholder="Ваше имя" required>
+
+        <input type="email" id="email"
+        placeholder="Ваш Email" required>
+
+        <textarea id="review"
+        placeholder="Напишите ваш отзыв или предложение..."
+        required></textarea>
+
+        <button class="btn" type="submit">
+            Отправить сообщение
+        </button>
+    </form>
+
+    <p id="message"></p>
+</section>
+
+<footer>
+    <h2>AGI-AKTAU ☕</h2>
+    <p>📍 Казахстан, город Актау, 7 микрорайон, дом 8</p>
+    <p>© 2026 Agi-Aktau Coffee House</p>
+    <p>Создано с любовью ❤️</p>
+</footer>
+
+<script>
+document.getElementById("feedback")
+.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+
+    document.getElementById("message").innerText =
+        "Спасибо, " + name + "! Ваш отзыв принят.";
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>
